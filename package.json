@@ -13,7 +13,7 @@
     "dev:full": "concurrently \"npm run server\" \"npm run dev\"",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "chromatic": "npx chromatic --project-token=chpt_c2342b21773b428 --build-script-name build-storybook"
+    "chromatic": "npx chromatic --build-script-name build-storybook"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
